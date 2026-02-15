@@ -1,0 +1,102 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fafafa;
+  color: #333;
+}
+
+/* Header and Navigation */
+header {
+  background-color: #00539C;
+  color: white;
+  padding: 10px 0;
+  text-align: center;
+}
+
+.navbar {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: #007acc;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+}
+
+.navbar li { position: relative; }
+.navbar li a {
+  display: block;
+  padding: 12px 18px;
+  color: white;
+  text-decoration: none;
+}
+.navbar li a:hover, .navbar li a.active {
+  background-color: #003366;
+}
+
+/* Dropdown Menu */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #007acc;
+  min-width: 180px;
+  z-index: 1;
+}
+.dropdown-content a {
+  padding: 10px 15px;
+  display: block;
+}
+.dropdown:hover .dropdown-content { display: block; }
+
+/* Sections */
+section {
+  padding: 20px;
+  margin: 20px;
+  background: white;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+/* Responsive Image */
+.responsive-img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+th, td { border: 1px solid #ccc; padding: 10px; }
+th { background-color: #e6f2ff; }
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+}
+input, textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+button {
+  background-color: #00539C;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+button:hover { background-color: #003f7f; }
+
+/* Advanced CSS: Responsive Layout */
+@media (max-width: 768px) {
+  .navbar { flex-direction: column; }
+}
